@@ -7,7 +7,7 @@
 1. fork 到自己的仓库
 2. 切到 phaseX 分支
 3. 从 phaseX 分支 切一个新的 xxx/phasex 分支，xxx 为成员名，后面的 x 为期数
-4. 文章均使用 Markdowm 格式，命名为id_日期(yyyyMMdd)_title.md(全部小写，下划线连接),例如： jinguo_20191224_howToMakeMoney.md
+4. 文章均使用 Markdowm 格式，命名为id_日期(yyyyMMdd)_title.md,例如： jinguo_20191224_howToMakeMoney.md
 5. 文章完成后 push 到自己仓库对应的远程分支，并提 pr 至 phaseX
 6. 每期的文章提交 pr 标题为 第 x 期：文章标题 by 你的名字 ，例如：第 1 期：如何快速学习赚钱技能 by 金果
 7. 基于每次 pr 进行审阅，提出修改或者有疑问的评论，审阅完毕给出评价，并标上 审阅完成 标签
